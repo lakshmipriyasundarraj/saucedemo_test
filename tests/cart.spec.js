@@ -21,7 +21,7 @@ const cart = new Cart(page);
 await cart.gotoCart();
 await expect(page).toHaveURL(urls.cartUrl);
 await expect(cart.cartItemsName).toHaveCount(2);
-const cartItemName = await cart.getAllCartItems();
+const cartItemName = await cart.getAllCartNames();
 expect(cartItemName).toEqual([texts.sauceLabsBackpack, texts.sauceLabsBikeLight]);
 })
 
@@ -31,4 +31,10 @@ await inventory.addToCart(texts.sauceLabsBackpack);
 await inventory.addToCart(texts.sauceLabsBikeLight);
 const cart = new Cart(page);
 await cart.gotoCart();
+await cart.removeCartProduct(texts.sauceLabsBackpack);
+const removecardcount = await cart.getremovecardcount()
+expect(removecardcount).toBe(1)
+const remainingCartItems = await cart.getAllCartNames();
+expect(remainingCartItems).toEqual([texts.sauceLabsBikeLight])
+
 })
