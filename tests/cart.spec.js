@@ -58,5 +58,7 @@ expect(total).toBeCloseTo(subtotal+tax, 2);
 await cart.clickFinishButton();
 await expect(page).toHaveURL(urls.ThankyouPage);
 await expect(cart.completeHeader).toHaveText('Thank you for your order!')
+await cart.verifyBacktoHome();
+await expect(page).toHaveURL(urls.inventoryUrl);
 
 })

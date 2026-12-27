@@ -14,7 +14,7 @@ this.Tax = page.locator('[data-test="tax-label"]');
 this.Total = page.locator('[data-test="total-label"]');
 this.finishButton = page.locator('[data-test="finish"]');
 this.completeHeader = page.locator('[data-test="complete-header"]');
-
+this.backToHome = page.locator('[data-test="back-to-products"]')
 }
 async gotoCart(){
     await this.cartLink.click();
@@ -68,6 +68,11 @@ async getTotal(){
 
 async clickFinishButton(){
 await this.finishButton.click();
+}
+
+async verifyBacktoHome(){
+    await this.backToHome.click();
+
 }
 
 
