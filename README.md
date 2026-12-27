@@ -13,10 +13,10 @@ This project is based on automating test scenarios for the SauceDemo application
 - Add products to cart
 - Remove products from cart
 - Checkout
+- Verify Thank You page
+- Navigate back to Home page
 
 ### Pending
-- Verify the Thank You page
-- Navigate back to the Home page
 - Generate and verify the order PDF
 
 ## Project Structure
