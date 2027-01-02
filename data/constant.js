@@ -2,10 +2,10 @@ import { privateDecrypt } from "node:crypto";
 
 export const urls = {
     loginUrl: '/',
-    inventoryUrl: 'https://www.saucedemo.com/inventory.html',
-    cartUrl: 'https://www.saucedemo.com/cart.html',
-    CheckoutPage : 'https://www.saucedemo.com/checkout-step-two.html',
-    ThankyouPage: 'https://www.saucedemo.com/checkout-complete.html'
+    inventoryUrl: '/inventory.html',
+    cartUrl: '/cart.html',
+    CheckoutPage : '/checkout-step-two.html',
+    ThankyouPage: '/checkout-complete.html'
 };
 export const texts = {
     productsTitle: 'Products',
