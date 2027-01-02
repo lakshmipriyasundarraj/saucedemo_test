@@ -14,7 +14,7 @@ test.beforeEach(async({page})=>{
     await loginPage.open();
 })
 test("user login valid @smoke",async({page})=>{
-loginPage.login(standardUser.username, standardUser.password);
+await loginPage.login(standardUser.username, standardUser.password);
 await expect(page).toHaveURL(urls.inventoryUrl)
 await expect(page.locator('.title')).toHaveText(texts.productsTitle)
 })
